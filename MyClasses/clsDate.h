@@ -2,6 +2,8 @@
 #include<ctime>
 #include<iostream>
 #include"clsString.h"
+#include<string>
+#include<iomanip>
 #pragma warning (disable: 4996)
 using namespace std;
 class clsDate
