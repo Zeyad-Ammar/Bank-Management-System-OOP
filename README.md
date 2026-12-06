@@ -81,3 +81,9 @@ Static Methods & Classes: Utilizing static members for utility functions and scr
 
 <h3>Learning Purpose</h3>
 This project represents a critical milestone in my software engineering journey. It was developed to master Object-Oriented Design before moving into Database Management Systems (DBMS). By simulating data persistence and complex entity relationships manually in C++, I have gained a foundational understanding of how professional-grade systems are architected and organized.
+
+<h3>Getting Started</h3>
+Prerequisites
+Windows OS
+Visual studio communty
+download the project or clone it then run it.
